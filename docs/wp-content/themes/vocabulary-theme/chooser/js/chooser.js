@@ -275,8 +275,19 @@ function renderMarkingFormats(state) {
     // set contents of plain text mark
     // [T]: reverse use of <template> since it has limits on tokenization capacity, even if
     // it allows more dev readability.
-    let template = document.getElementById('plain-text');
-    let templateContent = template.content.cloneNode(true);
+
+    // determine if generic mark is toggled.
+    plainTextGenericMark = document.querySelector('#plain-text-generic-mark').checked;
+
+    if (plainTextGenericMark == true) {
+        template = document.getElementById('plain-text-generic');
+        console.log('plain text generic mark true');
+    } else {
+        template = document.getElementById('plain-text');
+        console.log('plain text generic mark false');
+    }
+
+    templateContent = template.content.cloneNode(true);
     document.querySelector('#mark-your-work .plain-text.mark').textContent = '';
 
     function parseTokens(name, value, str){
@@ -299,7 +310,6 @@ function renderMarkingFormats(state) {
 
     if (plainTextFullName == true) {
         markProps.toolName = state.props.toolLong;
-
     } else {
         markProps.toolName = state.props.toolShort;
     }
@@ -355,7 +365,17 @@ function renderMarkingFormats(state) {
         markProps.toolName = state.props.toolShort;
     }
 
-    let richTextMark = '<a href="' + attribution.workLink + '">' + attribution.title + '</a>' + copyright + ' by ' + '<a href="' + attribution.creatorLink + '">' + attribution.creator + '</a>' + ' is ' + typeAsVerb  + ' ' + '<a href="' + state.props.toolURL + '">' + markProps.toolName + '</a>' + ccIconSet;
+    // determine if generic mark is toggled.
+    richTextGenericMark = document.querySelector('#rich-text-generic-mark').checked;
+
+    if (richTextGenericMark == true) {
+        richTextMark = 'This work' + ' is ' + typeAsVerb  + ' ' + '<a href="' + state.props.toolURL + '">' + markProps.toolName + '</a>' + ccIconSet;
+        console.log('plain text generic mark true');
+    } else {
+        richTextMark = '<a href="' + attribution.workLink + '">' + attribution.title + '</a>' + copyright + ' by ' + '<a href="' + attribution.creatorLink + '">' + attribution.creator + '</a>' + ' is ' + typeAsVerb  + ' ' + '<a href="' + state.props.toolURL + '">' + markProps.toolName + '</a>' + ccIconSet;
+        console.log('plain text generic mark false');
+    }
+
     document.querySelector('#mark-your-work .rich-text.mark').innerHTML = richTextMark;
 
 
@@ -368,8 +388,19 @@ function renderMarkingFormats(state) {
     } else {
         markProps.toolName = state.props.toolShort;
     }
+
+    // determine if generic mark is toggled.
+    htmlGenericMark = document.querySelector('#html-generic-mark').checked;
+
+    if (htmlGenericMark == true) {
+        htmlMark = 'This work' + ' is ' + typeAsVerb  + ' ' + '<a href="' + state.props.toolURL + '">' + markProps.toolName + '</a>' + ccIconSet;
+        console.log('plain text generic mark true');
+    } else {
+        htmlMark = '<a href="' + attribution.workLink + '">' + attribution.title + '</a>' + copyright + ' by ' + '<a href="' + attribution.creatorLink + '">' + attribution.creator + '</a>' + ' is ' + typeAsVerb  + ' ' + '<a href="' + state.props.toolURL + '">' + markProps.toolName + '</a>' + ccIconSet;
+        console.log('plain text generic mark false');
+    }
+
     //defaultHTML = '<p xmlns:cc="http://creativecommons.org/ns#">This work is licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="license noopener noreferrer">CC BY-SA 4.0<img src="https://mirrors.creativecommons.org/presskit/icons/cc.svg" alt=""><img src="https://mirrors.creativecommons.org/presskit/icons/by.svg" alt=""><img src="https://mirrors.creativecommons.org/presskit/icons/sa.svg" alt=""></a></p>';
-    let htmlMark = '<a href="' + attribution.workLink + '">' + attribution.title + '</a>' + copyright + ' by ' + '<a href="' + attribution.creatorLink + '">' + attribution.creator + '</a>' + ' is ' + typeAsVerb  + ' ' + '<a href="' + state.props.toolURL + '">' + markProps.toolName + '</a>' + ccIconSet;
     document.querySelector('#mark-your-work .html.mark').innerHTML = htmlMark;
 }
 
@@ -542,16 +573,105 @@ function watchFieldsets(fieldsets, state) {
     });
 }
 
-function watchAttributionDetails(fieldsets, state) {
+// Validates URL format (http/https required)
+function isValidURL(url) {
+    if (!url || url.trim() === '') return true;
+    const urlPattern = /^https?:\/\/.+\..+/i;
+    return urlPattern.test(url);
+}
 
+// Validates year is 4 digits and not in the future
+function isValidYear(year) {
+    if (!year || year.trim() === '') return true;
+    const yearPattern = /^\d{4}$/;
+    if (!yearPattern.test(year)) return false;
+    const yearNum = parseInt(year, 10);
+    const currentYear = new Date().getFullYear();
+    return yearNum >= 1000 && yearNum <= currentYear + 5;
+}
+
+// Displays error message below input field
+function showError(input, message) {
+    clearError(input);
+    input.classList.add('input-error');
+    const errorDiv = document.createElement('div');
+    errorDiv.className = 'error-message';
+    errorDiv.textContent = message;
+    errorDiv.setAttribute('role', 'alert');
+    input.parentNode.insertBefore(errorDiv, input.nextSibling);
+}
+
+// Removes error message and styling from input
+function clearError(input) {
+    input.classList.remove('input-error');
+    const nextElement = input.nextSibling;
+    if (nextElement && nextElement.classList && nextElement.classList.contains('error-message')) {
+        nextElement.remove();
+    }
+}
+
+// Validates individual input based on field type
+function validateInput(input) {
+    const inputId = input.id;
+    const value = input.value.trim();
+    clearError(input);
+
+    if (value === '') return true;
+
+    switch(inputId) {
+        case 'work-link':
+            if (!isValidURL(value)) {
+                showError(input, 'Please enter a valid URL starting with http:// or https:// (e.g., https://example.com)');
+                return false;
+            }
+            break;
+
+        case 'creator-link':
+            if (!isValidURL(value)) {
+                showError(input, 'Please enter a valid URL starting with http:// or https:// (e.g., https://example.com/profile)');
+                return false;
+            }
+            break;
+
+        case 'work-creation-year':
+            if (!isValidYear(value)) {
+                const currentYear = new Date().getFullYear();
+                showError(input, `Please enter a valid 4-digit year between 1000 and ${currentYear + 5} (e.g., ${currentYear})`);
+                return false;
+            }
+            break;
+    }
+
+    return true;
+}
+
+// Validates all attribution detail inputs at once
+function validateAllAttributionInputs() {
+    const inputs = document.querySelectorAll('#attribution-details input[type="text"]');
+    let allValid = true;
+    inputs.forEach(input => {
+        if (!validateInput(input)) {
+            allValid = false;
+        }
+    });
+    return allValid;
+}
+
+// Watches attribution detail inputs for validation
+function watchAttributionDetails(fieldsets, state) {
     let textFields = fieldsets[8].querySelectorAll('input');
 
     textFields.forEach((element, index) => {
-
-        element.addEventListener("keyup", (event) => {
-            renderMarkingFormats(state);
+        element.addEventListener("blur", (event) => {
+            validateInput(element);
         });
 
+        element.addEventListener("keyup", (event) => {
+            if (element.classList.contains('input-error')) {
+                validateInput(element);
+            }
+            renderMarkingFormats(state);
+        });
     });
 }
 
