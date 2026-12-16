@@ -12,7 +12,7 @@ msgstr ""
 "Project-Id-Version: deeds_ux\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2021-10-22 23:29:20+00:00\n"
-"PO-Revision-Date: 2026-03-17 21:28:49+00:00\n"
+"PO-Revision-Date: 2026-11-30 21:20:56+00:00\n"
 "Last-Translator: Petr Adam Dohnálek <dohnp5a1@gmail.com>, 2026\n"
 "Language-Team: https://www.transifex.com/creativecommons/teams/11342/eo/\n"
 "Language: eo\n"
@@ -22,7 +22,7 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "Language-Django: eo\n"
 "Language-Transifex: eo\n"
-"Percent-Translated: 78\n"
+"Percent-Translated: 100\n"
 
 #: i18n/__init__.py:122
 msgid "Generic"
@@ -38,7 +38,7 @@ msgstr "Tutmonda"
 
 #: i18n/__init__.py:125
 msgid "Universal"
-msgstr "Ĝenerala"
+msgstr "Universala"
 
 #: i18n/__init__.py:126
 msgid "Armenia"
@@ -134,7 +134,7 @@ msgstr "Francujo"
 
 #: i18n/__init__.py:149
 msgid "Georgia"
-msgstr ""
+msgstr "Kartvelujo"
 
 #: i18n/__init__.py:150
 msgid "Greece"
@@ -162,7 +162,7 @@ msgstr "Irlando"
 
 #: i18n/__init__.py:156
 msgid "Intergovernmental Organization"
-msgstr ""
+msgstr "Interregistara Organizaĵo"
 
 #: i18n/__init__.py:157
 msgid "Israel"
@@ -336,9 +336,7 @@ msgstr "Atribuite-Samkondiĉe"
 msgid ""
 "Copyright-Only Dedication (based on United States law) or Public Domain "
 "Certification"
-msgstr ""
-"Nuraŭtorrajta Dediĉo (bazita sur la Usona juro) \n"
-"aŭ Publikaĵa Deklaro"
+msgstr "Nuraŭtorrajta Dediĉo (bazita sur la usona juro) aŭ Publikaĵa Deklaro"
 
 #: i18n/__init__.py:207 templates/includes/deed_body_licenses.html:62
 msgid "Developing Nations"
@@ -386,13 +384,13 @@ msgstr "Publikaĵo"
 
 #: legal_tools/views.py:83
 msgid "Licenses"
-msgstr ""
+msgstr "Permesiloj"
 
 #: legal_tools/views.py:222 templates/deed.html:9
 #: templates/includes/snippet/title_with_icons.html:17
 #: templates/list-licenses.html:38 templates/list-publicdomain.html:30
 msgid "Deed"
-msgstr ""
+msgstr "Resumo"
 
 #: legal_tools/views.py:236
 #: templates/includes/snippet/title_with_icons.html:19
@@ -403,15 +401,15 @@ msgstr "Jura Teksto"
 
 #: legal_tools/views.py:452 templates/includes/related_links.html:15
 msgid "Licenses List"
-msgstr ""
+msgstr "Listo de Permesiloj"
 
 #: legal_tools/views.py:455 templates/includes/related_links.html:18
 msgid "Public Domain List"
-msgstr ""
+msgstr "Listo de Publikaĵoj"
 
 #: templates/base.html:3
 msgid "Home"
-msgstr ""
+msgstr "Hejmo"
 
 #: templates/base.html:42
 msgid "Skip to content"
@@ -419,15 +417,15 @@ msgstr "Transiri al enhavo"
 
 #: templates/deed.html:43 templates/legalcode.html:31
 msgid "Canonical URL"
-msgstr ""
+msgstr "Kanona retadreso"
 
 #: templates/deed.html:51
 msgid "See the legal code"
-msgstr ""
+msgstr "Vidu la juran tekston"
 
 #: templates/deed.html:76
 msgid "Footnotes"
-msgstr ""
+msgstr "Piednotoj"
 
 #: templates/deed.html:86
 msgid "appropriate credit"
@@ -443,9 +441,9 @@ msgid ""
 msgstr ""
 "Vi devas provizi la nomojn de la kreinto kaj atribuendaj partioj, "
 "aŭtorrajtan kaj permesilan atentigojn, malgarantiilon kaj ligilon al la "
-"materialo, se ili estas liveritaj. La versioj de la permesiloj Krea Komunaĵo"
-" antaŭ 4.0 ankaŭ postulas provizi titolon de la materialo, se ĝi estas "
-"liverata, kaj povas havi aliajn etajn malsamojn."
+"materialo, se ili estas liveritaj. La versioj de la permesiloj de la Krea "
+"Komunaĵo antaŭ 4.0 ankaŭ postulas provizi titolon de la materialo, se ĝi "
+"estas liverita, kaj povas havi aliajn etajn malsamojn."
 
 #: templates/deed.html:95 templates/deed.html:120 templates/deed.html:141
 #: templates/deed.html:163 templates/deed.html:183 templates/deed.html:204
@@ -465,7 +463,7 @@ msgid ""
 "indication of previous modifications. In 3.0 and earlier license versions, "
 "the indication of changes is only required if you create a derivative."
 msgstr ""
-"En 4.0 vi devas indiki, ĉu vi modifis la materialon, kaj konservi indikaĵojn"
+"En 4.0 vi devas indiki, se vi modifis la materialon, kaj konservi indikaĵojn"
 " pri antaŭaj modifoj. En 3.0 kaj pli fruaj versioj de permesiloj estas "
 "postulata indiko pri modifoj nur se vi kreas devenaĵon."
 
@@ -494,6 +492,9 @@ msgid ""
 "href=\"https://creativecommons.org/compatiblelicenses\"> "
 "https://creativecommons.org/compatiblelicenses</a>"
 msgstr ""
+"Vi rajtas uzi ankaŭ permesilon, indikitan kiel kongruan ĉe <a "
+"href=\"https://creativecommons.org/compatiblelicenses\"> "
+"https://creativecommons.org/compatiblelicenses</a>"
 
 #: templates/deed.html:177
 msgid "remix, transform, or build upon"
@@ -542,11 +543,11 @@ msgid ""
 "fair dealing, are not affected by the CC licenses."
 msgstr ""
 "La rajtoj de uzantoj laŭ esceptoj kaj limigoj, kiel justaj uzo kaj trakto, "
-"ne estas influitaj per la permesiloj Krea Komunaĵo."
+"ne estas influitaj de la permesiloj de la Krea Komunaĵo."
 
 #: templates/deed.html:261
 msgid "publicity, privacy, or moral rights"
-msgstr "publikigaj, privatecaj aŭ moralaj"
+msgstr "publikigaj, privatecaj aŭ moralaj rajtoj"
 
 #: templates/deed.html:262
 msgid ""
@@ -558,7 +559,7 @@ msgstr ""
 
 #: templates/deed.html:282
 msgid "jurisdictions "
-msgstr ""
+msgstr "jurisdikcioj "
 
 #: templates/deed.html:283
 msgid ""
@@ -566,7 +567,7 @@ msgid ""
 "restrictions in one jurisdiction may not be similarly free in other "
 "jurisdictions."
 msgstr ""
-"Aŭtorrajtaj kondiĉoj povas diversi inter jurisdikcioj. Verko aŭtorrajte "
+"Aŭtorrajtaj reguloj povas diversi inter jurisdikcioj. Verko aŭtorrajte "
 "neprotektata en unu jurisdikcio ne ĉiam estas same libera en aliaj."
 
 #: templates/deed.html:304
@@ -599,11 +600,11 @@ msgid ""
 msgstr ""
 "Aŭtorrajtaj leĝaroj en plimulto da jurisdikcioj en la mondo donas al la "
 "kreintoj „moralajn rajtojn“, kiuj povas iom kompensi damaĝon, se uzo de ilia"
-" verko estas konsiderata „fiega“."
+" verko estas konsiderata „malhonoriga“."
 
 #: templates/deed.html:350
 msgid "endorsement"
-msgstr "subtenas"
+msgstr "subteno"
 
 #: templates/deed.html:351
 msgid ""
@@ -615,7 +616,7 @@ msgstr ""
 
 #: templates/dev/404.html:4
 msgid "Page Not Found"
-msgstr ""
+msgstr "Paĝo ne trovita"
 
 #: templates/includes/deed_body_certification.html:3
 msgid ""
@@ -643,6 +644,29 @@ msgid ""
 "commercial, and in any way, including by methods that have not yet been "
 "invented or conceived.</p>"
 msgstr ""
+"<p>La persono aŭ personoj, kiuj asociis verkon kun ĉi tiu dokumento (la "
+"„Dediĉinto“ aŭ „Deklarinto“) ĉi-maniere aŭ (a) deklaris, ke laŭ ties plej "
+"bona scio, la verko de identigita aŭtoreco estas publikaĵo en la ŝtato, kie "
+"ĝi estis publikigita, aŭ (b) dediĉis la verkon kiel publikaĵon, do rezignis "
+"la tutan de ili posedatan aŭtorrajton por la verko de la sube identigita "
+"aŭtoreco (la „Verko“). La deklarinto krome rezignis ĉiujn aliajn, restantajn"
+" aŭtorrajtajn interesojn, kiujn li povis havi en la asociita verko, kaj "
+"estas tial sube menciita kiel „dediĉinto“.</p> <p>La deklarinto faris "
+"raciajn paŝojn por konfirmi la staton de la aŭtorrajto por ĉi tiu verko. La "
+"deklarinto konsciis, ke ties bonkreda peno neniel malgrandigas la responson,"
+" se la prideklarata verko efektive ne estas publikaĵo.</p> <p>La dediĉinto "
+"faris la agon por utilo de la tuta homaro, sed fakte kaŭzis tiel malutilon "
+"al siaj heredontoj kaj idoj. La dediĉinto intencis fari la dediĉon kiel "
+"evidentan agon de porĉiama rezigno pri ĉiuj kaj nuntempaj kaj estontaj, kaj "
+"certaj kaj eventualaj rajtoj por la verko, devenantaj el la aŭtorrajta "
+"leĝaro. La dediĉinto konsciis, ke tia rezigno pri ĉiuj rajtoj inkluzivis "
+"ankaŭ rezignon pri ĉiuj rajtoj eldevigi (juĝprocese aŭ alimaniere) la "
+"rajtojn por la verko.</p> <p>La dediĉinto konsciis, ke post kiam la verko "
+"estos liberigita kiel publikaĵo, ĝi rajtos esti libere reproduktata, "
+"distribuata, publikigata, uzata, modifata, aliaj verkoj rajtos baziĝi sur "
+"ĝi; ankaŭ alimaniere ĝi rajtos esti ekspluatata de iu ajn homo, por iu ajn "
+"kaj komerca kaj nekomerca celo, en iu ajn maniero, inkluzive metodojn "
+"ankoraŭ neinventitajn aŭ nepripensitajn.</p>"
 
 #: templates/includes/deed_body_licenses.html:6
 msgid "You are free to:"
@@ -663,7 +687,7 @@ msgid ""
 "To sample, mash-up, or otherwise creatively transform this work for "
 "noncommercial purposes."
 msgstr ""
-"Krei specimenojn, dispartigi aŭ kree transformi ĉi tiun verkon por "
+"Krei specimenojn, miksi aŭ alie kree transformi ĉi tiun verkon por "
 "nekomercaj celoj."
 
 #: templates/includes/deed_body_licenses.html:24
@@ -671,8 +695,8 @@ msgid ""
 "To sample, mash-up, or otherwise creatively transform this work for "
 "commercial or noncommercial purposes."
 msgstr ""
-"Krei specimenojn, dispartigi aŭ alimaniere kree transformi la verkon por "
-"komercaj aŭ nekomercaj celoj."
+"Krei specimenojn, miksi aŭ alimaniere kree transformi la verkon por komercaj"
+" aŭ nekomercaj celoj."
 
 #: templates/includes/deed_body_licenses.html:28
 msgid ""
@@ -707,16 +731,16 @@ msgid ""
 "The licensor cannot revoke these freedoms as long as you follow the license "
 "terms."
 msgstr ""
-"La permesinto ne povas malvalidigi la rajtojn, se vi obeas la kondiĉojn de "
-"la permesilo."
+"La permesinto ne povas malvalidigi la rajtojn, se vi obeas la regulojn de la"
+" permesilo."
 
 #: templates/includes/deed_body_licenses.html:56
 msgid "Under the following terms:"
-msgstr "Laŭ la jenaj kondiĉoj:"
+msgstr "Laŭ la jenaj reguloj:"
 
 #: templates/includes/deed_body_licenses.html:63
 msgid "You may exercise the above freedoms in developing nations only. "
-msgstr ""
+msgstr "Vi rajtas realigi la ĉi-suprajn rajtojn nur en evolulandoj."
 
 #: templates/includes/deed_body_licenses.html:70
 msgid ""
@@ -733,8 +757,8 @@ msgstr ""
 "<span rel=\"cc:requires\" "
 "resource=\"http://creativecommons.org/ns#Notice\"><a href=\"#ref-indicate-"
 "changes\" id=\"src-indicate-changes\">indiki, se estas faritaj "
-"modifoj</a></span>. Vi rajtas tion fari en iu ajn racia maniero, sed ne en "
-"kielo supoziganta, ke la permesinto subtenas vin aŭ vian uzon."
+"modifoj</a></span>. Vi rajtas tion fari ĉiel ajn racie, sed ne en maniero "
+"supoziganta, ke la permesinto subtenas vin aŭ vian uzon."
 
 #: templates/includes/deed_body_licenses.html:77
 msgid ""
@@ -774,15 +798,15 @@ msgid ""
 "you create from it."
 msgstr ""
 "Vi ne rajtas uzi ĉi tiun verkon por reklami aŭ propagandi ion ajn krom la "
-"rezultan verkon, kiun vi surbaze de ĝi kreas. "
+"rezultan verkon, kiun vi surbaze de ĝi kreas."
 
 #: templates/includes/deed_body_licenses.html:101
 msgid ""
 "For any reuse or distribution, you must make clear to others the license "
 "terms of this work. The best way to do this is with a link to this web page."
 msgstr ""
-"Por iu ajn reuzo aŭ distribuo, vi devas klarigi al la aliuloj la kondiĉojn "
-"de la permesilo por la verko. Ideale per ligilo al ĉi tiu retpaĝo."
+"Por iu ajn reuzo aŭ distribuo, vi devas klarigi al la aliuloj la regulojn de"
+" la permesilo por la verko. Ideale per ligilo al ĉi tiu retpaĝo."
 
 #: templates/includes/deed_body_licenses.html:107
 msgid ""
@@ -802,9 +826,9 @@ msgid ""
 "id=\"src-technological-measures\">technological measures</a> that legally "
 "restrict others from doing anything the license permits."
 msgstr ""
-"Vi ne rajtas apliki jurajn ilojn aŭ <a href=\"#ref-technological-measures\" "
-"id=\"src-technological-measures\">teĥnologiajn rimedojn</a>, kiuj jure "
-"limigus uzon de la materialo, ebligitan pere de la permesilo."
+"Vi ne rajtas apliki jurajn regulojn aŭ <a href=\"#ref-technological-"
+"measures\" id=\"src-technological-measures\">teĥnologiajn rimedojn</a>, kiuj"
+" jure limigus uzon de la materialo, ebligitan pere de la permesilo."
 
 #: templates/includes/deed_body_licenses.html:118
 msgid "Notices:"
@@ -816,9 +840,9 @@ msgid ""
 "resolved by <a href=\"#ref-mediation-and-arbitration\" id=\"src-mediation-"
 "and-arbitration\">mediation and arbitration</a> unless otherwise agreed."
 msgstr ""
-"Se la Permesanto estas interregistara organizaĵo, konfliktoj estos solvataj "
+"Se la Permesinto estis interregistara organizaĵo, konfliktoj estos solvataj "
 "per <a href=\"#ref-mediation-and-arbitration\" id=\"src-mediation-and-"
-"arbitration\">mediacio kaj arbitracio</a>, se ne estas interkonsentita alia "
+"arbitration\">mediacio kaj arbitracio</a>, se ne estis interkonsentita alia "
 "maniero."
 
 #: templates/includes/deed_body_licenses.html:127
@@ -828,7 +852,7 @@ msgid ""
 "href=\"#ref-exception-or-limitation\" id=\"src-exception-or-"
 "limitation\">exception or limitation</a>."
 msgstr ""
-"Vi ne devas konformiĝi al la permesilo por elementoj de la materialoj, "
+"Vi ne devas konformiĝi al la permesilo por elementoj de la materialo, "
 "apartenantaj al la publikaĵaro, aŭ kie via uzo estas permesita laŭ aplikebla"
 " <a href=\"#ref-exception-or-limitation\" id=\"src-exception-or-"
 "limitation\">escepto aŭ limigo</a>."
@@ -900,9 +924,9 @@ msgid ""
 " and the right to object to derogatory treatments."
 msgstr ""
 "En iuj jurisdikcioj povas <a href=\"#ref-moral-rights\" id=\"src-moral-"
-"rights\">moralaj rajtoj</a> de la aŭtoro daŭri ankaŭ post fino de la "
+"rights\">moralaj rajtoj</a> de la aŭtoro daŭri ankaŭ post la fino de la "
 "aŭtorrajta protekto. Ĉi tiuj rajtoj povas inkluzivi rajtojn esti identigata "
-"kiel aŭtoro kaj protesti kontraŭ fiega prilaboro de la verko."
+"kiel aŭtoro kaj protesti kontraŭ malhonoriga prilaboro de la verko."
 
 #: templates/includes/deed_body_mark.html:44
 msgid ""
@@ -927,13 +951,14 @@ msgstr ""
 #: templates/includes/deed_body_unimplemented.html:7
 #: templates/legalcode.html:82
 msgid "Unimplemented"
-msgstr ""
+msgstr "Nerealigita"
 
 #: templates/includes/deed_body_unimplemented.html:7
 #: templates/legalcode.html:82
 msgid ""
 "this legal tool does not have a valid template. Please report this issue:"
 msgstr ""
+"ĉi tiu jura ilo ne havas validan ŝablonon. Bonvolu raporti ĉi tiun eraron:"
 
 #: templates/includes/deed_body_zero.html:7
 msgid ""
@@ -942,10 +967,10 @@ msgid ""
 "worldwide under copyright law, including all related and neighboring rights,"
 " to the extent allowed by law."
 msgstr ""
-"La persono, asociinta verkon al ĉi tiu dokumento, <b>dediĉis</b> la verkon "
-"al la publiko per rezigno pri ĉiuj siaj rajtoj por la verko, ekzistintaj "
+"La persono, asociinta verkon kun ĉi tiu resumo, <b>dediĉis</b> la verkon "
+"kiel publikaĵon per rezigno pri ĉiuj siaj rajtoj por la verko, ekzistintaj "
 "tutmonde laŭ la aŭtorrajta leĝaro, inkluzive ĉiujn rilatajn kaj najbarajn "
-"rajtojn, ĝis la amplekso permesita de leĝaro."
+"rajtojn, ĝis la amplekso permesita de leĝo."
 
 #: templates/includes/deed_body_zero.html:8
 msgid ""
@@ -973,10 +998,9 @@ msgid ""
 "this deed makes no warranties about the work, and disclaims liability for "
 "all uses of the work, to the fullest extent permitted by applicable law."
 msgstr ""
-"Se ne estas eksplicite menciita aliaĵo, la persono asociinta la verkon al ĉi"
-" tiu dokumento liveras pri la verko neniujn garantiojn kaj rifuzas responson"
-" por ĉiu ajn ties uzo, ĝis la maksimuma amplekso permesita de aplikebla "
-"leĝo."
+"Se ne estas eksplicite menciita aliaĵo, la persono asociinta la verkon kun "
+"ĉi tiu resumo liveras pri la verko neniujn garantiojn kaj rifuzas responson "
+"por ĉiu ajn ties uzo, ĝis la maksimuma amplekso permesita de aplikebla leĝo."
 
 #: templates/includes/deed_body_zero.html:18
 msgid ""
@@ -998,7 +1022,7 @@ msgstr "Disponeblaj lingvoj"
 #: templates/includes/notice_newer_license.html:3
 #: templates/includes/notice_zero.html:3
 msgid "Notice"
-msgstr ""
+msgstr "Atentigo"
 
 #: templates/includes/notice_40.html:5
 msgid ""
@@ -1007,9 +1031,9 @@ msgid ""
 "review all of the terms and conditions of the actual license before using "
 "the licensed material."
 msgstr ""
-"Ĉi tiu dokumento emfazas nur iujn el la ĉefaj ecoj kaj nocioj de la efektiva"
-" permesilo. Ĝi ne estas permesilo kaj havas nenian juran valoron. Estas "
-"rekomendinde atenteme pripensi ĉiujn el la nocioj kaj kondiĉoj de la "
+"Ĉi tiu resumo emfazas nur iujn el la ĉefaj ecoj kaj reguloj de la efektiva "
+"permesilo. Ĝi ne estas permesilo kaj havas nenian juran valoron. Estas "
+"rekomendinde atenteme pripensi ĉiujn el la reguloj kaj kondiĉoj de la "
 "efektiva permesilo antaŭ uzo de la disponebligita materialo."
 
 #: templates/includes/notice_40.html:13
@@ -1019,12 +1043,12 @@ msgid ""
 "summarizes does not create a lawyer-client or any other relationship."
 msgstr ""
 "La organizaĵo Krea Komunaĵo ne estas advokata firmao kaj ne provizas jurajn "
-"servojn. Distribuado, aperigado aŭ ligado al ĉi tiu dokumento aŭ permesilo, "
+"servojn. Distribuado, aperigado aŭ ligado al ĉi tiu resumo aŭ permesilo, "
 "kiun ĝi resumas, kreas nek rilaton de juristo kaj kliento nek ajnan alian."
 
 #: templates/includes/notice_about_cc_and_trademark.html:3
 msgid "About Creative Commons"
-msgstr ""
+msgstr "Pri la Krea Komunaĵo"
 
 #: templates/includes/notice_about_cc_and_trademark.html:5
 msgid ""
@@ -1045,16 +1069,34 @@ msgid ""
 "avoidance of doubt, this paragraph does not form part of the public "
 "licenses."
 msgstr ""
+"La Krea Komunaĵo ne estas partio en siaj publikaj permesiloj. Malgraŭ tio, "
+"la Krea Komunaĵo povas decidi apliki unu el siaj publikaj permesiloj al "
+"materialo, kiun ĝi publikigas, kaj en tiuj okazoj ĝi estos konsiderata la "
+"„Permesinto“. La teksto de la publikaj permesiloj de la Krea Komunaĵo estas "
+"dediĉita al la publikaĵaro laŭ la <a "
+"href=\"/publicdomain/zero/1.0/\">Publikaĵiga Dediĉo CC0</a>. Krom por la "
+"limigita celo indiki, ke materialo estis disponigita laŭ publika permesilo "
+"de la Krea Komunaĵo, aŭ kiel alie permesite laŭ la reguloj de la Krea "
+"Komunaĵo publikigitaj ĉe <a "
+"href=\"/policies/\">creativecommons.org/policies</a>, la Krea Komunaĵo ne "
+"permesas la uzon de la varmarko „Creative Commons“ nek de iu ajn alia "
+"varmarko aŭ emblemo de la Krea Komunaĵo sen sia antaŭa skriba konsento, "
+"inkluzive, sen limigo, rilate al iaj ajn nerajtigitaj modifoj de iuj ajn el "
+"siaj publikaj permesiloj aŭ rilate al iuj ajn aliaj aranĝoj, interkomprenoj "
+"aŭ interkonsentoj pri uzo de disponigita materialo. Por eviti dubojn, ĉi tiu"
+" paragrafo ne konsistigas parton de la publikaj permesiloj."
 
 #: templates/includes/notice_about_cc_and_trademark.html:25
 msgid ""
 "Creative Commons may be contacted at <a "
 "href=\"//creativecommons.org/\">creativecommons.org</a>."
 msgstr ""
+"La organizaĵon Krea Komunaĵo eblas kontakti ĉe <a "
+"href=\"//creativecommons.org/\">creativecommons.org</a>."
 
 #: templates/includes/notice_about_licenses_and_cc.html:4
 msgid "About the license and Creative Commons"
-msgstr ""
+msgstr "Pri la permesilo kaj la Krea Komunaĵo"
 
 #: templates/includes/notice_about_licenses_and_cc.html:7
 msgid ""
@@ -1068,6 +1110,14 @@ msgid ""
 "liability for damages resulting from their use to the fullest extent "
 "possible."
 msgstr ""
+"Creative Commons Corporation („Krea Komunaĵo“) ne estas advokata firmao kaj "
+"liveras nek jurajn servojn nek jurajn konsilojn. Distribuo de publikaj "
+"permesiloj de la Krea Komunaĵo kreas nek rilaton inter juristo kaj kliento "
+"nek ajnan alian. La Krea Komunaĵo disponigas siajn permesilojn kaj rilatajn "
+"informojn „kiaj ili estas“. La Krea Komunaĵo donas neniajn garantiojn "
+"koncerne siajn permesilojn, materialojn disponigitajn laŭ iliaj reguloj kaj "
+"kondiĉoj, aŭ rilatajn informojn. La Krea Komunaĵo malakceptas ĉiun responson"
+" pri damaĝoj rezultantaj el ilia uzo ĝis la maksimuma ebla amplekso."
 
 #: templates/includes/notice_certification.html:5
 msgid ""
@@ -1075,7 +1125,7 @@ msgid ""
 "the US. For dedicating new works to the public domain, we recommend <a "
 "href=\"/choose/zero/\">CC0</a>."
 msgstr ""
-"Ĉi tiu ilo estas bazita sur la Usona juro kaj verŝajne ne aplikeblas ekster "
+"Ĉi tiu ilo estas bazita sur la usona juro kaj verŝajne ne aplikeblas ekster "
 "Usono. Por dediĉi novajn verkojn kiel publikaĵon, ni rekomendas <a "
 "href=\"/choose/zero/\">CC0</a>."
 
@@ -1087,7 +1137,7 @@ msgid ""
 msgstr ""
 "La organizaĵo Krea Komunaĵo <a "
 "href=\"http://creativecommons.org/retiredlicenses\">malaktualigis ĉi tiun "
-"juran ilon</a> kaj malrekomendas apliki tiun por verkoj."
+"juran ilon</a> kaj malrekomendas apliki ĝin al verkoj."
 
 #: templates/includes/notice_newer_license.html:5
 msgid ""
@@ -1097,6 +1147,11 @@ msgid ""
 "href=\"/choose/\"> licensing your own work</a>, we strongly recommend the "
 "use of the 4.0 license instead:"
 msgstr ""
+"Ĉi tiu estas pli malnova versio de ĉi tiu permesilo. Kompare kun antaŭaj "
+"versioj, tiuj 4.0 de ĉiuj permesiloj de la Krea Komunaĵo estas <a "
+"href=\"/version4/\">pli afablaj al uzantoj kaj interŝtate pli fortikaj</a>. "
+"Se vi <a href=\"/choose/\"> disponigas vian propran verkon</a>, ni forte "
+"rekomendas anstataŭe uzi la version 4.0 de la permesilo:"
 
 #: templates/includes/notice_zero.html:4
 msgid ""
@@ -1114,12 +1169,12 @@ msgid ""
 msgstr ""
 "<p>La Popola Resumo ne estas jura ilo, sed nura konciza helpilo faciliganta "
 "kompreni la Juran Tekston de CC0, esprimanta al nejuristoj ties fundamentajn"
-" nociojn. Konsideru ĝin afabla interfaco por la Jura Teksto. La Resumo mem "
+" regulojn. Konsideru ĝin afabla interfaco por la Jura Teksto. La Resumo mem "
 "havas nenian juran valoron kaj ĝia enhavo ne aperas en la Jura Teksto de "
 "CC0.</p> <p>La organizaĵo Krea Komunaĵo nek estas jura firmao nek provizas "
 "jurajn servojn. Distribuado, aperigado aŭ ligado al la Popola Resumo kreas "
 "nenian rilaton de advokato kaj kliento.</p> <p>La Krea Komunaĵo kontrolis "
-"aŭtorrajtan staton de neniu el la verkoj, por kiu estas CC0 aplikita. La "
+"aŭtorrajtan staton de neniu el la verkoj, al kiu estas CC0 aplikita. La "
 "organizaĵo garantias nenion pri iu ajn verko aŭ ties aŭtorrajta stato en iu "
 "ajn jurisdikcio kaj rifuzas ĉiun responson pri ĉiuj ajn uzoj de ajna verko. "
 "</p>"
@@ -1130,14 +1185,17 @@ msgid ""
 "tools that allow creators to share their work. Our legal tools are free to "
 "use."
 msgstr ""
+"La Krea Komunaĵo estas la neprofitcela organizaĵo malantaŭ la malfermaj "
+"permesiloj kaj aliaj juraj iloj, kiuj ebligas al kreantoj kunhavigi siajn "
+"verkojn. Niaj juraj iloj estas uzeblaj senpage."
 
 #: templates/includes/related_links.html:10
 msgid "Learn more about our work"
-msgstr ""
+msgstr "Eksciu pli pri nia laboro"
 
 #: templates/includes/related_links.html:11
 msgid "Learn more about CC Licensing"
-msgstr ""
+msgstr "Eksciu pli pri permesiloj de la Krea Komunaĵo"
 
 #: templates/includes/related_links.html:12
 msgid "Support our work"
@@ -1145,7 +1203,7 @@ msgstr "Subtenu nian laboron"
 
 #: templates/includes/related_links.html:13
 msgid "Use the license for your own material."
-msgstr ""
+msgstr "Uzu la permesilon por via propra materialo."
 
 #: templates/includes/translations.html:4
 msgid "This page is available in the following languages:"
@@ -1153,7 +1211,7 @@ msgstr "Ĉi tiu paĝo estas disponebla en la jenaj lingvoj:"
 
 #: templates/includes/use_of_licenses.html:8
 msgid "Using Creative Commons Public Licenses"
-msgstr ""
+msgstr "Uzado de publikaj permesiloj de la Krea Komunaĵo"
 
 #: templates/includes/use_of_licenses.html:10
 msgid ""
@@ -1164,10 +1222,16 @@ msgid ""
 "considerations are for informational purposes only, are not exhaustive, and "
 "do not form part of our licenses."
 msgstr ""
+"La publikaj permesiloj de la Krea Komunaĵo provizas norman aron da reguloj "
+"kaj kondiĉoj, kiujn kreantoj kaj aliaj rajtoposedantoj povas uzi por "
+"kunhavigi originajn aŭtorajn verkojn kaj alian materialon protektatan de "
+"aŭtorrajto kaj certaj aliaj rajtoj specifitaj en la ĉi-suba publika "
+"permesilo. La jenaj konsideroj servas nur por informaj celoj, ne estas "
+"elĉerpaj, kaj ne konsistigas parton de niaj permesiloj."
 
 #: templates/includes/use_of_licenses.html:20
 msgid "Considerations for licensors"
-msgstr ""
+msgstr "Konsideroj por permesontoj"
 
 #: templates/includes/use_of_licenses.html:22
 msgid ""
@@ -1183,10 +1247,22 @@ msgid ""
 "href=\"https://wiki.creativecommons.org/wiki/Considerations_for_licensors_and_licensees#Considerations_for_licensors\">More"
 " considerations for licensors.</a>"
 msgstr ""
+"Niaj publikaj permesiloj estas destinitaj por uzo de tiuj, kiuj estas "
+"rajtigitaj doni al la publiko permeson uzi materialon en manieroj alie "
+"limigitaj de aŭtorrajto kaj certaj aliaj rajtoj. Niaj permesiloj estas "
+"nerevokeblaj. Permesontoj devas legi kaj kompreni la regulojn kaj kondiĉojn "
+"de la elektita permesilo antaŭ ties apliko. Permesontoj ankaŭ devas akiri "
+"ĉiujn necesajn rajtojn antaŭ kiam ili aplikas niajn permesilojn, por ke la "
+"publiko povu reuzi la materialon kiel atendate. Permesontoj devas klare "
+"marki iun ajn materialon ne submetitan al la permesilo. Tio inkluzivas alian"
+" materialon disponebligitan laŭ permesilo de la Krea Komunaĵo, aŭ materialon"
+" uzatan laŭ escepto aŭ limigo de la aŭtorrajto. <a "
+"href=\"https://wiki.creativecommons.org/wiki/Considerations_for_licensors_and_licensees#Considerations_for_licensors\">Pliaj"
+" konsideroj por permesontoj.</a>"
 
 #: templates/includes/use_of_licenses.html:37
 msgid "Considerations for the public"
-msgstr ""
+msgstr "Konsideroj por la publiko"
 
 #: templates/includes/use_of_licenses.html:39
 msgid ""
@@ -1204,44 +1280,60 @@ msgid ""
 "href=\"https://wiki.creativecommons.org/wiki/Considerations_for_licensors_and_licensees#Considerations_for_licensees\">More"
 " considerations for the public.</a>"
 msgstr ""
+"Uzante unu el niaj publikaj permesiloj, permesanto rajtigas la publikon uzi "
+"la permesitan materialon laŭ specifitaj reguloj kaj kondiĉoj. Se la permeso "
+"de la permesinto ne estas bezonata pro iu ajn kialo – ekzemple, pro iu ajn "
+"aplikebla escepto aŭ limigo de la aŭtorrajto – tiam tiu uzo ne estas "
+"reguligata de la permesilo. Niaj permesiloj donas nur permesojn laŭ "
+"aŭtorrajto kaj certaj aliaj rajtoj, kiujn permesinto estis rajtigita doni. "
+"Uzo de la permesita materialo povas tamen esti limigita pro aliaj kialoj, "
+"inkluzive de tio, ke aliaj personoj posedas aŭtorrajton aŭ aliajn rajtojn "
+"pri la materialo. Permesinto povas havi specialajn petojn, ekzemple pri tio,"
+" ke ĉiuj ŝanĝoj estu markitaj aŭ priskribitaj. Kvankam niaj permesiloj ne "
+"postulas tion, oni instigas vin respekti tiujn petojn, kie tio estas racia. "
+"<a "
+"href=\"https://wiki.creativecommons.org/wiki/Considerations_for_licensors_and_licensees#Considerations_for_licensees\">Pliaj"
+" konsideroj por la publiko.</a>"
 
 #: templates/legalcode.html:36
 msgid "Other formats"
-msgstr ""
+msgstr "Aliaj dosierformoj"
 
 #: templates/legalcode.html:39
 msgid "Plain Text"
-msgstr ""
+msgstr "Platteksto"
 
 #: templates/legalcode.html:47
 msgid "See the deed"
-msgstr ""
+msgstr "Vidu la resumon"
 
 #: templates/legalcode.html:53
 msgid "Version"
-msgstr ""
+msgstr "Versio"
 
 #: templates/legalcode.html:54
 msgid ""
 "See the <a href=\"/legal-code-errata/\">errata page</a> for any corrections "
 "and the date of change"
 msgstr ""
+"Vidu la <a href=\"/legal-code-errata/\">paĝon pri eraroj</a> por eventualaj "
+"korektoj kaj la dato de ŝanĝo"
 
 #: templates/legalcode.html:95
 msgid "Hide Considerations for Licensors"
-msgstr ""
+msgstr "Kaŝi Konsiderojn por Permesontoj"
 
 #: templates/legalcode.html:96
 msgid "Show Considerations for Licensors"
-msgstr ""
+msgstr "Montri Konsiderojn por Permesontoj"
 
 #: templates/legalcode.html:97
 msgid "Hide Considerations for the Public"
-msgstr ""
+msgstr "Kaŝi Konsiderojn por la Publiko"
 
 #: templates/legalcode.html:98
 msgid "Show Considerations for the Public"
-msgstr ""
+msgstr "Montri Konsiderojn por la Publiko"
 
 #: templates/list-licenses.html:55 templates/list-licenses.html:71
 #: templates/list-publicdomain.html:45 templates/list-publicdomain.html:61
@@ -1250,8 +1342,8 @@ msgstr "Lingvo"
 
 #: templates/list-licenses.html:57 templates/list-publicdomain.html:47
 msgid "Legal Tools"
-msgstr ""
+msgstr "Juraj Iloj"
 
 #: templates/redirect.html:5
 msgid "Redirect to:"
-msgstr ""
+msgstr "Alidirekti al:"
